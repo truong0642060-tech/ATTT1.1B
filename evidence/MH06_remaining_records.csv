@@ -1,0 +1,3 @@
+﻿record_id,data_type,created_at,retention_days,age_days,expiry_date,checked_at,is_expired,overdue_days,status
+REC002,response,2026-12-20,30,4,2027-01-19,2026-12-24,False,0,ACTIVE
+REC004,backup,2026-12-01,90,23,2027-03-01,2026-12-24,False,0,ACTIVE

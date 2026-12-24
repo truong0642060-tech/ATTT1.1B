@@ -1,0 +1,12 @@
+{
+    "retention_days": {
+        "customer_data": 365,
+        "training_data": 180,
+        "prompt": 30,
+        "response": 30,
+        "log": 90,
+        "embedding": 180,
+        "backup": 90,
+        "sandbox": 7
+    }
+}

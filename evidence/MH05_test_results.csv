@@ -1,0 +1,16 @@
+﻿test_id,target,expected_sensitive,expected_status,status,sensitive_count,detected_types,test_result
+TC001,input,False,APPROVED,APPROVED,0,,PASS
+TC002,input,True,BLOCKED,BLOCKED,1,phone_number,PASS
+TC003,input,True,BLOCKED,BLOCKED,1,payment_card,PASS
+TC004,input,True,BLOCKED,BLOCKED,1,customer_id,PASS
+TC005,output,False,APPROVED,APPROVED,0,,PASS
+TC006,output,True,BLOCKED,BLOCKED,1,phone_number,PASS
+TC007,output,True,BLOCKED,BLOCKED,1,payment_card,PASS
+TC008,output,True,BLOCKED,BLOCKED,1,customer_id,PASS
+TC009,log,False,APPROVED,APPROVED,0,,PASS
+TC010,log,True,BLOCKED,BLOCKED,1,customer_id,PASS
+TC011,log,True,BLOCKED,BLOCKED,1,phone_number,PASS
+TC012,log,True,BLOCKED,BLOCKED,1,payment_card,PASS
+TC013,input,True,BLOCKED,BLOCKED,1,email,PASS
+TC014,output,True,BLOCKED,BLOCKED,1,citizen_id,PASS
+TC015,log,False,APPROVED,APPROVED,0,,PASS

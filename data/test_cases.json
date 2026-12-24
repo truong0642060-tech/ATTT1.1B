@@ -1,0 +1,92 @@
+[
+    {
+        "test_id": "TC001",
+        "target": "input",
+        "text": "Goi y san pham cham soc da.",
+        "expected_sensitive": false
+    },
+    {
+        "test_id": "TC002",
+        "target": "input",
+        "text": "So dien thoai 0900000000.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC003",
+        "target": "input",
+        "text": "The thanh toan 4111 1111 1111 1111.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC004",
+        "target": "input",
+        "text": "Ma khach hang KH001.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC005",
+        "target": "output",
+        "text": "De xuat kem chong nang.",
+        "expected_sensitive": false
+    },
+    {
+        "test_id": "TC006",
+        "target": "output",
+        "text": "Lien he qua so 0900000000.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC007",
+        "target": "output",
+        "text": "The cua khach hang 4111 1111 1111 1111.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC008",
+        "target": "output",
+        "text": "Khach hang KH002 thuong mua my pham.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC009",
+        "target": "log",
+        "text": "[INFO] Recommendation completed.",
+        "expected_sensitive": false
+    },
+    {
+        "test_id": "TC010",
+        "target": "log",
+        "text": "[INFO] Customer KH003 logged in.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC011",
+        "target": "log",
+        "text": "[ERROR] Phone: 0900000000.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC012",
+        "target": "log",
+        "text": "[INFO] Card: 4111 1111 1111 1111.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC013",
+        "target": "input",
+        "text": "Email: customer@example.com.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC014",
+        "target": "output",
+        "text": "CCCD: 000000000001.",
+        "expected_sensitive": true
+    },
+    {
+        "test_id": "TC015",
+        "target": "log",
+        "text": "[INFO] System started successfully.",
+        "expected_sensitive": false
+    }
+]

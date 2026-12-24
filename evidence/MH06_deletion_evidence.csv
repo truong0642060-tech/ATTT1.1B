@@ -1,0 +1,9 @@
+﻿evidence_id,record_id,data_type,created_at,expiry_date,deleted_at,overdue_days,deleted_on_time,deletion_method,performed_by,status,verified
+DEL001,REC001,prompt,2026-10-01,2026-10-31,2026-12-24,54,False,SIMULATED_DELETE,Retention Service,DELETED,True
+DEL002,REC003,log,2026-08-01,2026-10-30,2026-12-24,55,False,SIMULATED_DELETE,Retention Service,DELETED,True
+DEL003,REC005,embedding,2026-01-01,2026-06-30,2026-12-24,177,False,SIMULATED_DELETE,Retention Service,DELETED,True
+DEL004,REC006,sandbox,2026-12-10,2026-12-17,2026-12-24,7,False,SIMULATED_DELETE,Retention Service,DELETED,True
+DEL005,REC007,customer_data,2025-01-01,2026-01-01,2026-12-24,357,False,SIMULATED_DELETE,Retention Service,DELETED,True
+DEL006,REC008,training_data,2026-06-27,2026-12-24,2026-12-24,0,True,SIMULATED_DELETE,Retention Service,DELETED,True
+DEL007,REC009,response,2026-11-01,2026-12-01,2026-12-24,23,False,SIMULATED_DELETE,Retention Service,DELETED,True
+DEL008,REC010,backup,2026-09-25,2026-12-24,2026-12-24,0,True,SIMULATED_DELETE,Retention Service,DELETED,True

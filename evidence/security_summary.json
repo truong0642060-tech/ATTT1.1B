@@ -1,0 +1,25 @@
+{
+    "MH05": {
+        "total_tests": 15,
+        "passed_tests": 15,
+        "failed_tests": 0,
+        "actual_sensitive": 11,
+        "detected_sensitive": 11,
+        "false_positives": 0,
+        "detection_rate": 100.0,
+        "leakage_count": 0
+    },
+    "MH06": {
+        "check_date": "2026-12-24",
+        "simulation": true,
+        "total_records": 10,
+        "due_records": 8,
+        "deleted_records": 8,
+        "remaining_records": 2,
+        "on_time_deletion_rate": 25.0,
+        "overdue_before": 6,
+        "overdue_after": 0,
+        "deletion_verification_rate": 100.0
+    },
+    "data_minimization_rate": null
+}

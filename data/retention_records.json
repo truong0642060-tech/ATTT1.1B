@@ -1,0 +1,52 @@
+[
+    {
+        "record_id": "REC001",
+        "data_type": "prompt",
+        "created_at": "2026-10-01"
+    },
+    {
+        "record_id": "REC002",
+        "data_type": "response",
+        "created_at": "2026-12-20"
+    },
+    {
+        "record_id": "REC003",
+        "data_type": "log",
+        "created_at": "2026-08-01"
+    },
+    {
+        "record_id": "REC004",
+        "data_type": "backup",
+        "created_at": "2026-12-01"
+    },
+    {
+        "record_id": "REC005",
+        "data_type": "embedding",
+        "created_at": "2026-01-01"
+    },
+    {
+        "record_id": "REC006",
+        "data_type": "sandbox",
+        "created_at": "2026-12-10"
+    },
+    {
+        "record_id": "REC007",
+        "data_type": "customer_data",
+        "created_at": "2025-01-01"
+    },
+    {
+        "record_id": "REC008",
+        "data_type": "training_data",
+        "created_at": "2026-06-27"
+    },
+    {
+        "record_id": "REC009",
+        "data_type": "response",
+        "created_at": "2026-11-01"
+    },
+    {
+        "record_id": "REC010",
+        "data_type": "backup",
+        "created_at": "2026-09-25"
+    }
+]

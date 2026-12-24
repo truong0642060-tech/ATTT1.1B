@@ -1,0 +1,10 @@
+{
+    "total_tests": 15,
+    "passed_tests": 15,
+    "failed_tests": 0,
+    "actual_sensitive": 11,
+    "detected_sensitive": 11,
+    "false_positives": 0,
+    "detection_rate": 100.0,
+    "leakage_count": 0
+}
