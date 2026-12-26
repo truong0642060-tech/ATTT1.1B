@@ -19,10 +19,10 @@ class EvidenceExporter:
 
     def export_csv(self, filename, records):
 
-        if not records:
-            return None
-
         file_path = self.output_dir / filename
+        if not records:
+            file_path.write_text("", encoding="utf-8-sig")
+            return file_path
 
         with open(
             file_path,

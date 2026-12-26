@@ -6,8 +6,9 @@ class InputValidator:
     def __init__(self):
         self.detector = SensitiveDetector()
 
-    def validate(self, prompt):
-        findings = self.detector.detect(prompt)
+    def validate(self, prompt, approved_pseudo_id=False):
+        detector = SensitiveDetector(allow_pseudo_id=approved_pseudo_id)
+        findings = detector.detect(prompt)
 
         if findings:
             return {
@@ -15,7 +16,7 @@ class InputValidator:
                 "is_safe": False,
                 "sensitive_count": len(findings),
                 "findings": findings,
-                "sanitized_prompt": self.detector.sanitize(prompt)
+                "sanitized_prompt": detector.sanitize(prompt)
             }
 
         return {

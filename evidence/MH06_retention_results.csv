@@ -1,11 +1,29 @@
-﻿record_id,data_type,created_at,retention_days,age_days,expiry_date,checked_at,is_expired,overdue_days,status
-REC001,prompt,2026-10-01,30,84,2026-10-31,2026-12-24,True,54,EXPIRED
-REC002,response,2026-12-20,30,4,2027-01-19,2026-12-24,False,0,ACTIVE
-REC003,log,2026-08-01,90,145,2026-10-30,2026-12-24,True,55,EXPIRED
-REC004,backup,2026-12-01,90,23,2027-03-01,2026-12-24,False,0,ACTIVE
-REC005,embedding,2026-01-01,180,357,2026-06-30,2026-12-24,True,177,EXPIRED
-REC006,sandbox,2026-12-10,7,14,2026-12-17,2026-12-24,True,7,EXPIRED
-REC007,customer_data,2025-01-01,365,722,2026-01-01,2026-12-24,True,357,EXPIRED
-REC008,training_data,2026-06-27,180,180,2026-12-24,2026-12-24,True,0,EXPIRED
-REC009,response,2026-11-01,30,53,2026-12-01,2026-12-24,True,23,EXPIRED
-REC010,backup,2026-09-25,90,90,2026-12-24,2026-12-24,True,0,EXPIRED
+﻿record_id,store,data_type,created_at,retention_rule,expiry_date,checked_at,is_expired,is_overdue,overdue_days,overdue_seconds,status,policy_method
+REC001,KHO-01,customer_ai_copy,2026-09-23T12:00:00,90 days,2026-12-22T12:00:00,2026-12-24T12:00:00,True,True,2,172800,EXPIRED,Xóa logic; xóa vật lý trong 30 ngày
+REC002,KHO-01,customer_ai_copy,2026-09-25T12:00:00,90 days,2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Xóa logic; xóa vật lý trong 30 ngày
+REC003,KHO-01,customer_ai_copy,2026-09-26T12:00:00,90 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa logic; xóa vật lý trong 30 ngày
+REC004,KHO-02,pseudonymized_data,2026-09-23T12:00:00,90 days,2026-12-22T12:00:00,2026-12-24T12:00:00,True,True,2,172800,EXPIRED,Xóa vật lý và bảng khóa liên quan
+REC005,KHO-02,pseudonymized_data,2026-09-25T12:00:00,90 days,2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Xóa vật lý và bảng khóa liên quan
+REC006,KHO-02,pseudonymized_data,2026-09-26T12:00:00,90 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa vật lý và bảng khóa liên quan
+REC007,KHO-03,sandbox,2026-11-22T12:00:00,30 days,2026-12-22T12:00:00,2026-12-24T12:00:00,True,True,2,172800,EXPIRED,Hủy môi trường hoặc xóa tập dữ liệu
+REC008,KHO-03,sandbox,2026-11-24T12:00:00,30 days,2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Hủy môi trường hoặc xóa tập dữ liệu
+REC009,KHO-03,sandbox,2026-11-25T12:00:00,30 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Hủy môi trường hoặc xóa tập dữ liệu
+REC010,KHO-05,technical_log,2026-12-15T12:00:00,7 days,2026-12-22T12:00:00,2026-12-24T12:00:00,True,True,2,172800,EXPIRED,Xóa tự động theo TTL
+REC011,KHO-05,technical_log,2026-12-17T12:00:00,7 days,2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Xóa tự động theo TTL
+REC012,KHO-05,technical_log,2026-12-18T12:00:00,7 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa tự động theo TTL
+REC013,KHO-06,backup,2026-12-08T12:00:00,14 days,2026-12-22T12:00:00,2026-12-24T12:00:00,True,True,2,172800,EXPIRED,Ghi đè theo chu kỳ; áp lại danh sách xóa khi khôi phục
+REC014,KHO-06,backup,2026-12-10T12:00:00,14 days,2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Ghi đè theo chu kỳ; áp lại danh sách xóa khi khôi phục
+REC015,KHO-06,backup,2026-12-11T12:00:00,14 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Ghi đè theo chu kỳ; áp lại danh sách xóa khi khôi phục
+REC016,KHO-04,embedding,2026-11-14T12:00:00,"90 days, no later than source expiry",2026-12-23T12:00:00,2026-12-24T12:00:00,True,True,1,86400,EXPIRED,Xóa vector và cập nhật chỉ mục
+REC017,KHO-04,embedding,2026-11-24T12:00:00,"90 days, no later than source expiry",2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Xóa vector và cập nhật chỉ mục
+REC018,KHO-04,embedding,2026-12-14T12:00:00,"90 days, no later than source expiry",2027-01-03T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa vector và cập nhật chỉ mục
+REC019,KHO-05,audit_log,2025-12-22T12:00:00,12 calendar months,2026-12-22T12:00:00,2026-12-24T12:00:00,True,True,2,172800,EXPIRED,Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt
+REC020,KHO-05,audit_log,2025-12-24T12:00:00,12 calendar months,2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt
+REC021,KHO-05,audit_log,2025-12-25T12:00:00,12 calendar months,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt
+REC022,KHO-05,audit_log,2025-12-21T12:00:00,12 calendar months,2026-12-21T12:00:00,2026-12-24T12:00:00,False,False,0,0,HOLD,Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt
+REC023,KHO-07,prompt,2026-12-24T11:58:00,Zero retention after response completion,2026-12-24T11:59:30,2026-12-24T12:00:00,True,True,0,30,EXPIRED,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa
+REC024,KHO-07,prompt,2026-12-24T11:59:00,Zero retention after response completion,2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa
+REC025,KHO-07,prompt,2026-12-24T11:59:50,Zero retention after response completion,,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa
+REC026,KHO-07,response,2026-12-24T11:58:00,Zero retention after response completion,2026-12-24T11:59:30,2026-12-24T12:00:00,True,True,0,30,EXPIRED,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa
+REC027,KHO-07,response,2026-12-24T11:59:00,Zero retention after response completion,2026-12-24T12:00:00,2026-12-24T12:00:00,True,False,0,0,EXPIRED,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa
+REC028,KHO-07,response,2026-12-24T11:59:50,Zero retention after response completion,,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa

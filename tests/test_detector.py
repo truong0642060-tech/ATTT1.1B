@@ -1,69 +1,27 @@
-import json
 import unittest
-from pathlib import Path
 
+from main import evaluate_case, load_json
 from src.input_validator import InputValidator
 from src.output_validator import OutputValidator
 from src.log_validator import LogValidator
-from src.sensitive_detector import SensitiveDetector
 
 
 class TestSensitiveDetection(unittest.TestCase):
-
-    def setUp(self):
-
-        self.validators = {
-            "input": InputValidator(),
-            "output": OutputValidator(),
-            "log": LogValidator()
-        }
-
-        self.detector = SensitiveDetector()
-
-        data_path = (
-            Path(__file__).resolve().parent.parent
-            / "data"
-            / "test_cases.json"
-        )
-
-        with open(data_path, "r", encoding="utf-8") as file:
-            self.test_cases = json.load(file)
-
     def test_detection(self):
-
-        for case in self.test_cases:
-
+        for case in load_json("test_cases.json"):
             with self.subTest(test_id=case["test_id"]):
-
-                validator = self.validators[case["target"]]
-
-                result = validator.validate(case["text"])
-
-                expected_status = (
-                    "BLOCKED"
-                    if case["expected_sensitive"]
-                    else "APPROVED"
-                )
-
-                self.assertEqual(
-                    result["status"],
-                    expected_status
-                )
+                self.assertEqual(evaluate_case(case)["test_result"], "PASS")
 
     def test_sanitization(self):
-
-        for case in self.test_cases:
-
+        for case in load_json("test_cases.json"):
             with self.subTest(test_id=case["test_id"]):
+                self.assertTrue(evaluate_case(case)["sanitization_pass"])
 
-                sanitized = self.detector.sanitize(
-                    case["text"]
-                )
-
-                self.assertTrue(
-                    self.detector.is_safe(sanitized)
-                )
-
-
-if __name__ == "__main__":
-    unittest.main()
+    def test_id_context(self):
+        validator = InputValidator()
+        self.assertEqual(validator.validate("MT_0001")["status"], "BLOCKED")
+        self.assertEqual(validator.validate("MT_0001", approved_pseudo_id=True)["status"], "APPROVED")
+        self.assertEqual(validator.validate("KH_000001", approved_pseudo_id=True)["status"], "BLOCKED")
+        self.assertEqual(validator.validate("MT_12345678", approved_pseudo_id=True)["status"], "BLOCKED")
+        self.assertEqual(OutputValidator().validate("MT_0001")["status"], "BLOCKED")
+        self.assertEqual(LogValidator().validate("MT_0001")["status"], "BLOCKED")

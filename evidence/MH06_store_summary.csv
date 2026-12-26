@@ -1,0 +1,8 @@
+﻿store,total_records,due_records,simulated_deleted,remaining_records,overdue_before,overdue_after,on_time_deletion_rate,verified
+KHO-01,3,2,2,1,1,0,50.0,2
+KHO-02,3,2,2,1,1,0,50.0,2
+KHO-03,3,2,2,1,1,0,50.0,2
+KHO-04,3,2,2,1,1,0,50.0,2
+KHO-05,7,4,4,3,2,0,50.0,4
+KHO-06,3,2,2,1,1,0,50.0,2
+KHO-07,6,4,4,2,2,0,50.0,4

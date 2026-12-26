@@ -1,16 +1,31 @@
-﻿test_id,target,expected_sensitive,expected_status,status,sensitive_count,detected_types,test_result
-TC001,input,False,APPROVED,APPROVED,0,,PASS
-TC002,input,True,BLOCKED,BLOCKED,1,phone_number,PASS
-TC003,input,True,BLOCKED,BLOCKED,1,payment_card,PASS
-TC004,input,True,BLOCKED,BLOCKED,1,customer_id,PASS
-TC005,output,False,APPROVED,APPROVED,0,,PASS
-TC006,output,True,BLOCKED,BLOCKED,1,phone_number,PASS
-TC007,output,True,BLOCKED,BLOCKED,1,payment_card,PASS
-TC008,output,True,BLOCKED,BLOCKED,1,customer_id,PASS
-TC009,log,False,APPROVED,APPROVED,0,,PASS
-TC010,log,True,BLOCKED,BLOCKED,1,customer_id,PASS
-TC011,log,True,BLOCKED,BLOCKED,1,phone_number,PASS
-TC012,log,True,BLOCKED,BLOCKED,1,payment_card,PASS
-TC013,input,True,BLOCKED,BLOCKED,1,email,PASS
-TC014,output,True,BLOCKED,BLOCKED,1,citizen_id,PASS
-TC015,log,False,APPROVED,APPROVED,0,,PASS
+﻿test_id,source_row,target,approved_pseudo_id,expected_sensitive,expected_status,status,expected_items,sensitive_count,correct_items,missed_items,false_positive_items,expected_types,detected_types,sanitization_pass,test_result
+TC001,1,input,False,False,APPROVED,APPROVED,0,0,0,0,0,,,True,PASS
+TC002,2,input,False,True,BLOCKED,BLOCKED,1,1,1,0,0,phone_number,phone_number,True,PASS
+TC003,3,input,False,True,BLOCKED,BLOCKED,1,1,1,0,0,payment_card,payment_card,True,PASS
+TC004,4,input,False,True,BLOCKED,BLOCKED,1,1,1,0,0,customer_id,customer_id,True,PASS
+TC005,5,output,False,False,APPROVED,APPROVED,0,0,0,0,0,,,True,PASS
+TC006,6,output,False,True,BLOCKED,BLOCKED,1,1,1,0,0,phone_number,phone_number,True,PASS
+TC007,7,output,False,True,BLOCKED,BLOCKED,1,1,1,0,0,payment_card,payment_card,True,PASS
+TC008,8,output,False,True,BLOCKED,BLOCKED,1,1,1,0,0,customer_id,customer_id,True,PASS
+TC009,9,log,False,False,APPROVED,APPROVED,0,0,0,0,0,,,True,PASS
+TC010,10,log,False,True,BLOCKED,BLOCKED,1,1,1,0,0,customer_id,customer_id,True,PASS
+TC011,11,log,False,True,BLOCKED,BLOCKED,1,1,1,0,0,phone_number,phone_number,True,PASS
+TC012,12,log,False,True,BLOCKED,BLOCKED,1,1,1,0,0,payment_card,payment_card,True,PASS
+TC013,13,input,False,True,BLOCKED,BLOCKED,1,1,1,0,0,email,email,True,PASS
+TC014,14,output,False,True,BLOCKED,BLOCKED,1,1,1,0,0,citizen_id,citizen_id,True,PASS
+TC015,15,log,False,False,APPROVED,APPROVED,0,0,0,0,0,,,True,PASS
+TC016,16,input,True,False,APPROVED,APPROVED,0,0,0,0,0,,,True,PASS
+TC017,17,input,False,True,BLOCKED,BLOCKED,1,1,1,0,0,pseudo_id,pseudo_id,True,PASS
+TC018,18,output,False,True,BLOCKED,BLOCKED,1,1,1,0,0,pseudo_id,pseudo_id,True,PASS
+TC019,19,log,False,True,BLOCKED,BLOCKED,1,1,1,0,0,pseudo_id,pseudo_id,True,PASS
+TC020,20,input,True,True,BLOCKED,BLOCKED,1,1,1,0,0,pseudo_id,pseudo_id,True,PASS
+TC021,21,input,False,True,BLOCKED,BLOCKED,1,1,1,0,0,person_name,person_name,True,PASS
+TC022,22,output,False,True,BLOCKED,BLOCKED,1,1,1,0,0,person_name,person_name,True,PASS
+TC023,23,log,False,True,BLOCKED,BLOCKED,1,1,1,0,0,ip_address,ip_address,True,PASS
+TC024,24,input,False,True,BLOCKED,BLOCKED,2,2,2,0,0,"email, phone_number","email, phone_number",True,PASS
+TC025,25,output,False,True,BLOCKED,BLOCKED,2,2,2,0,0,"payment_card, payment_secret","payment_card, payment_secret",True,PASS
+TC026,26,log,False,True,BLOCKED,BLOCKED,2,2,2,0,0,"email, person_name","email, person_name",True,PASS
+TC027,27,input,False,True,BLOCKED,BLOCKED,1,1,1,0,0,customer_id,customer_id,True,PASS
+TC028,28,output,False,False,APPROVED,APPROVED,0,0,0,0,0,,,True,PASS
+TC029,29,log,False,False,APPROVED,APPROVED,0,0,0,0,0,,,True,PASS
+TC030,30,input,True,False,APPROVED,APPROVED,0,0,0,0,0,,,True,PASS

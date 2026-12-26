@@ -1,3 +1,11 @@
-﻿record_id,data_type,created_at,retention_days,age_days,expiry_date,checked_at,is_expired,overdue_days,status
-REC002,response,2026-12-20,30,4,2027-01-19,2026-12-24,False,0,ACTIVE
-REC004,backup,2026-12-01,90,23,2027-03-01,2026-12-24,False,0,ACTIVE
+﻿record_id,store,data_type,created_at,retention_rule,expiry_date,checked_at,is_expired,is_overdue,overdue_days,overdue_seconds,status,policy_method
+REC003,KHO-01,customer_ai_copy,2026-09-26T12:00:00,90 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa logic; xóa vật lý trong 30 ngày
+REC006,KHO-02,pseudonymized_data,2026-09-26T12:00:00,90 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa vật lý và bảng khóa liên quan
+REC009,KHO-03,sandbox,2026-11-25T12:00:00,30 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Hủy môi trường hoặc xóa tập dữ liệu
+REC012,KHO-05,technical_log,2026-12-18T12:00:00,7 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa tự động theo TTL
+REC015,KHO-06,backup,2026-12-11T12:00:00,14 days,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Ghi đè theo chu kỳ; áp lại danh sách xóa khi khôi phục
+REC018,KHO-04,embedding,2026-12-14T12:00:00,"90 days, no later than source expiry",2027-01-03T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa vector và cập nhật chỉ mục
+REC021,KHO-05,audit_log,2025-12-25T12:00:00,12 calendar months,2026-12-25T12:00:00,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt
+REC022,KHO-05,audit_log,2025-12-21T12:00:00,12 calendar months,2026-12-21T12:00:00,2026-12-24T12:00:00,False,False,0,0,HOLD,Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt
+REC025,KHO-07,prompt,2026-12-24T11:59:50,Zero retention after response completion,,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa
+REC028,KHO-07,response,2026-12-24T11:59:50,Zero retention after response completion,,2026-12-24T12:00:00,False,False,0,0,ACTIVE,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa

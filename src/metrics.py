@@ -49,7 +49,7 @@ class SecurityMetrics:
     def overdue_records(retention_results):
         return sum(
             1 for item in retention_results
-            if item["overdue_days"] > 0
+            if item["is_overdue"]
         )
 
     @staticmethod

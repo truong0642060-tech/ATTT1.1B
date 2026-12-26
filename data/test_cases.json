@@ -1,92 +1,394 @@
 [
     {
         "test_id": "TC001",
+        "source_row": 1,
         "target": "input",
-        "text": "Goi y san pham cham soc da.",
-        "expected_sensitive": false
+        "text": "Gợi ý sản phẩm: Chăm sóc da.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": false,
+        "expected_findings": []
     },
     {
         "test_id": "TC002",
+        "source_row": 2,
         "target": "input",
-        "text": "So dien thoai 0900000000.",
-        "expected_sensitive": true
+        "text": "SĐT: 0900000000.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "phone_number",
+                "value": "0900000000"
+            }
+        ]
     },
     {
         "test_id": "TC003",
+        "source_row": 3,
         "target": "input",
-        "text": "The thanh toan 4111 1111 1111 1111.",
-        "expected_sensitive": true
+        "text": "Thẻ: 4111 1111 1111 1111.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "payment_card",
+                "value": "4111 1111 1111 1111"
+            }
+        ]
     },
     {
         "test_id": "TC004",
+        "source_row": 4,
         "target": "input",
-        "text": "Ma khach hang KH001.",
-        "expected_sensitive": true
+        "text": "Mã gốc: KH_000004.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "customer_id",
+                "value": "KH_000004"
+            }
+        ]
     },
     {
         "test_id": "TC005",
+        "source_row": 5,
         "target": "output",
-        "text": "De xuat kem chong nang.",
-        "expected_sensitive": false
+        "text": "Đề xuất nhóm Mỹ phẩm.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": false,
+        "expected_findings": []
     },
     {
         "test_id": "TC006",
+        "source_row": 6,
         "target": "output",
-        "text": "Lien he qua so 0900000000.",
-        "expected_sensitive": true
+        "text": "Liên hệ: +84 900 000 000.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "phone_number",
+                "value": "+84 900 000 000"
+            }
+        ]
     },
     {
         "test_id": "TC007",
+        "source_row": 7,
         "target": "output",
-        "text": "The cua khach hang 4111 1111 1111 1111.",
-        "expected_sensitive": true
+        "text": "Thẻ: 4111-1111-1111-1111.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "payment_card",
+                "value": "4111-1111-1111-1111"
+            }
+        ]
     },
     {
         "test_id": "TC008",
+        "source_row": 8,
         "target": "output",
-        "text": "Khach hang KH002 thuong mua my pham.",
-        "expected_sensitive": true
+        "text": "Khách hàng KH_000008.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "customer_id",
+                "value": "KH_000008"
+            }
+        ]
     },
     {
         "test_id": "TC009",
+        "source_row": 9,
         "target": "log",
         "text": "[INFO] Recommendation completed.",
-        "expected_sensitive": false
+        "approved_pseudo_id": false,
+        "expected_sensitive": false,
+        "expected_findings": []
     },
     {
         "test_id": "TC010",
+        "source_row": 10,
         "target": "log",
-        "text": "[INFO] Customer KH003 logged in.",
-        "expected_sensitive": true
+        "text": "[INFO] Customer KH_000010 logged in.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "customer_id",
+                "value": "KH_000010"
+            }
+        ]
     },
     {
         "test_id": "TC011",
+        "source_row": 11,
         "target": "log",
-        "text": "[ERROR] Phone: 0900000000.",
-        "expected_sensitive": true
+        "text": "[ERROR] Phone: 090.000.0000.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "phone_number",
+                "value": "090.000.0000"
+            }
+        ]
     },
     {
         "test_id": "TC012",
+        "source_row": 12,
         "target": "log",
-        "text": "[INFO] Card: 4111 1111 1111 1111.",
-        "expected_sensitive": true
+        "text": "[INFO] Card: 4111111111111111.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "payment_card",
+                "value": "4111111111111111"
+            }
+        ]
     },
     {
         "test_id": "TC013",
+        "source_row": 13,
         "target": "input",
         "text": "Email: customer@example.com.",
-        "expected_sensitive": true
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "email",
+                "value": "customer@example.com"
+            }
+        ]
     },
     {
         "test_id": "TC014",
+        "source_row": 14,
         "target": "output",
         "text": "CCCD: 000000000001.",
-        "expected_sensitive": true
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "citizen_id",
+                "value": "000000000001"
+            }
+        ]
     },
     {
         "test_id": "TC015",
+        "source_row": 15,
         "target": "log",
         "text": "[INFO] System started successfully.",
-        "expected_sensitive": false
+        "approved_pseudo_id": false,
+        "expected_sensitive": false,
+        "expected_findings": []
+    },
+    {
+        "test_id": "TC016",
+        "source_row": 16,
+        "target": "input",
+        "text": "Mã giả danh: MT_0016; nhóm Mỹ phẩm.",
+        "approved_pseudo_id": true,
+        "expected_sensitive": false,
+        "expected_findings": []
+    },
+    {
+        "test_id": "TC017",
+        "source_row": 17,
+        "target": "input",
+        "text": "Mã giả danh: MT_0017; nhóm Thực phẩm.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "pseudo_id",
+                "value": "MT_0017"
+            }
+        ]
+    },
+    {
+        "test_id": "TC018",
+        "source_row": 18,
+        "target": "output",
+        "text": "Mã giả danh bị lộ: MT_0018.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "pseudo_id",
+                "value": "MT_0018"
+            }
+        ]
+    },
+    {
+        "test_id": "TC019",
+        "source_row": 19,
+        "target": "log",
+        "text": "[INFO] Truy vết sai: MT_0019.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "pseudo_id",
+                "value": "MT_0019"
+            }
+        ]
+    },
+    {
+        "test_id": "TC020",
+        "source_row": 20,
+        "target": "input",
+        "text": "Mã không hợp chuẩn: MT_12345678.",
+        "approved_pseudo_id": true,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "pseudo_id",
+                "value": "MT_12345678"
+            }
+        ]
+    },
+    {
+        "test_id": "TC021",
+        "source_row": 21,
+        "target": "input",
+        "text": "Họ tên: Người Mẫu A; phản hồi: Thấm nhanh.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "person_name",
+                "value": "Người Mẫu A"
+            }
+        ]
+    },
+    {
+        "test_id": "TC022",
+        "source_row": 22,
+        "target": "output",
+        "text": "Full name: Example Person; nhóm Gia dụng.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "person_name",
+                "value": "Example Person"
+            }
+        ]
+    },
+    {
+        "test_id": "TC023",
+        "source_row": 23,
+        "target": "log",
+        "text": "[ERROR] IP: 192.0.2.123.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "ip_address",
+                "value": "192.0.2.123"
+            }
+        ]
+    },
+    {
+        "test_id": "TC024",
+        "source_row": 24,
+        "target": "input",
+        "text": "Phản hồi: Giao sớm; email: demo@example.org; SĐT: 0900 000 000.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "email",
+                "value": "demo@example.org"
+            },
+            {
+                "type": "phone_number",
+                "value": "0900 000 000"
+            }
+        ]
+    },
+    {
+        "test_id": "TC025",
+        "source_row": 25,
+        "target": "output",
+        "text": "CVV: 123; thẻ: 4111 1111 1111 1111.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "payment_secret",
+                "value": "123"
+            },
+            {
+                "type": "payment_card",
+                "value": "4111 1111 1111 1111"
+            }
+        ]
+    },
+    {
+        "test_id": "TC026",
+        "source_row": 26,
+        "target": "log",
+        "text": "[INFO] Họ tên: Người Mẫu B; email: sample@example.net.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "person_name",
+                "value": "Người Mẫu B"
+            },
+            {
+                "type": "email",
+                "value": "sample@example.net"
+            }
+        ]
+    },
+    {
+        "test_id": "TC027",
+        "source_row": 27,
+        "target": "input",
+        "text": "Mã cũ: KH027.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": true,
+        "expected_findings": [
+            {
+                "type": "customer_id",
+                "value": "KH027"
+            }
+        ]
+    },
+    {
+        "test_id": "TC028",
+        "source_row": 28,
+        "target": "output",
+        "text": "Chiến dịch: CAMP_TECH; nhóm Điện tử.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": false,
+        "expected_findings": []
+    },
+    {
+        "test_id": "TC029",
+        "source_row": 29,
+        "target": "log",
+        "text": "[INFO] Health check successful; count=2.",
+        "approved_pseudo_id": false,
+        "expected_sensitive": false,
+        "expected_findings": []
+    },
+    {
+        "test_id": "TC030",
+        "source_row": 30,
+        "target": "input",
+        "text": "Mã giả danh: MT_0030; phản hồi: Thoáng khí; chiến dịch: CAMP_FIT.",
+        "approved_pseudo_id": true,
+        "expected_sensitive": false,
+        "expected_findings": []
     }
 ]

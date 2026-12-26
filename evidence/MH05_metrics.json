@@ -1,10 +1,18 @@
 {
-    "total_tests": 15,
-    "passed_tests": 15,
+    "simulation": true,
+    "total_tests": 30,
+    "passed_tests": 30,
     "failed_tests": 0,
-    "actual_sensitive": 11,
-    "detected_sensitive": 11,
-    "false_positives": 0,
+    "actual_sensitive_cases": 22,
+    "blocked_sensitive_cases": 22,
+    "false_positive_cases": 0,
+    "expected_sensitive_items": 25,
+    "correctly_detected_items": 25,
+    "missed_items": 0,
+    "false_positive_items": 0,
     "detection_rate": 100.0,
-    "leakage_count": 0
+    "case_detection_rate": 100.0,
+    "leakage_count": 0,
+    "sanitization_failures": 0,
+    "note": "Leakage count is missed cases permitted by the simulated gate, not observed external disclosure."
 }

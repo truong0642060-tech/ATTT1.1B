@@ -1,0 +1,31 @@
+pseudo_id,region_approx,last_category,order_cnt_90d,campaign_tag,feedback_clean
+MT_0001,"Q.1, TP.HCM",Chăm sóc da,3,CAMP_SUMMER,"Giao nhanh, hợp da dầu"
+MT_0002,"Q.7, TP.HCM",Gia dụng,1,CAMP_HOME,Cần thêm hướng dẫn lắp
+MT_0003,"Hải Châu, Đà Nẵng",Thời trang,4,CAMP_NEW,"Form vừa, vải ổn"
+MT_0004,"Cầu Giấy, Hà Nội",Đồ uống,6,CAMP_LOYAL,Đặt định kỳ tiện lợi
+MT_0005,"Q.3, TP.HCM",Mỹ phẩm,2,CAMP_SUMMER,Mùi dịu nhẹ
+MT_0006,"Ninh Kiều, Cần Thơ",Điện tử,1,CAMP_TECH,Pin dùng ổn
+MT_0007,"Thủ Đức, TP.HCM",Thực phẩm,5,CAMP_FRESH,Đóng gói sạch sẽ
+MT_0008,"Thanh Khê, Đà Nẵng",Giày dép,2,CAMP_NEW,Đi êm chân
+MT_0009,"Đống Đa, Hà Nội",Sách,3,CAMP_EDU,Giao đúng hẹn
+MT_0010,"Q.10, TP.HCM",Thể thao,2,CAMP_FIT,Co giãn tốt
+MT_0011,"Bình Thạnh, TP.HCM",Chăm sóc da,4,CAMP_LOYAL,Không kích ứng
+MT_0012,"Tây Hồ, Hà Nội",Gia dụng,1,CAMP_HOME,Giá hợp lý
+MT_0013,"Sơn Trà, Đà Nẵng",Du lịch,2,CAMP_SUMMER,Gọn nhẹ
+MT_0014,"Q.5, TP.HCM",Thời trang,3,CAMP_NEW,Màu giống mô tả
+MT_0015,"Gò Vấp, TP.HCM",Đồ uống,7,CAMP_LOYAL,Hay mua theo combo
+MT_0016,"Hoàn Kiếm, Hà Nội",Mỹ phẩm,1,CAMP_GIFT,Hộp quà đẹp
+MT_0017,"Biên Hòa, Đồng Nai",Thực phẩm,4,CAMP_FRESH,Hàng tươi
+MT_0018,"TP. Thủ Đức, TP.HCM",Điện tử,2,CAMP_TECH,Cáp sạc hơi ngắn
+MT_0019,"Liên Chiểu, Đà Nẵng",Thể thao,1,CAMP_FIT,Đúng thông số
+MT_0020,"Hà Đông, Hà Nội",Giày dép,3,CAMP_NEW,Mũi giày hơi ôm
+MT_0021,"Tân Bình, TP.HCM",Chăm sóc da,2,CAMP_SUMMER,Thấm nhanh
+MT_0022,"Cái Răng, Cần Thơ",Gia dụng,2,CAMP_HOME,Dễ vệ sinh
+MT_0023,"Long Biên, Hà Nội",Sách,5,CAMP_EDU,Nhiều đầu sách
+MT_0024,"Phú Nhuận, TP.HCM",Thời trang,1,CAMP_GIFT,Giao sớm
+MT_0025,"Ngũ Hành Sơn, Đà Nẵng",Du lịch,1,CAMP_SUMMER,Chống nước ổn
+MT_0026,"Q.11, TP.HCM",Thực phẩm,6,CAMP_FRESH,Chất lượng ổn định
+MT_0027,"Ba Đình, Hà Nội",Đồ uống,3,CAMP_LOYAL,Ít đường
+MT_0028,"Dĩ An, Bình Dương",Điện tử,1,CAMP_TECH,Bảo hành rõ ràng
+MT_0029,"Q.8, TP.HCM",Mỹ phẩm,4,CAMP_LOYAL,Tái mua lần 2
+MT_0030,"Hải An, Hải Phòng",Thể thao,2,CAMP_FIT,Thoáng khí

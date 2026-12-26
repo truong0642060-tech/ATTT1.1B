@@ -1,9 +1,19 @@
-﻿evidence_id,record_id,data_type,created_at,expiry_date,deleted_at,overdue_days,deleted_on_time,deletion_method,performed_by,status,verified
-DEL001,REC001,prompt,2026-10-01,2026-10-31,2026-12-24,54,False,SIMULATED_DELETE,Retention Service,DELETED,True
-DEL002,REC003,log,2026-08-01,2026-10-30,2026-12-24,55,False,SIMULATED_DELETE,Retention Service,DELETED,True
-DEL003,REC005,embedding,2026-01-01,2026-06-30,2026-12-24,177,False,SIMULATED_DELETE,Retention Service,DELETED,True
-DEL004,REC006,sandbox,2026-12-10,2026-12-17,2026-12-24,7,False,SIMULATED_DELETE,Retention Service,DELETED,True
-DEL005,REC007,customer_data,2025-01-01,2026-01-01,2026-12-24,357,False,SIMULATED_DELETE,Retention Service,DELETED,True
-DEL006,REC008,training_data,2026-06-27,2026-12-24,2026-12-24,0,True,SIMULATED_DELETE,Retention Service,DELETED,True
-DEL007,REC009,response,2026-11-01,2026-12-01,2026-12-24,23,False,SIMULATED_DELETE,Retention Service,DELETED,True
-DEL008,REC010,backup,2026-09-25,2026-12-24,2026-12-24,0,True,SIMULATED_DELETE,Retention Service,DELETED,True
+﻿evidence_id,record_id,store,data_type,created_at,expiry_date,deleted_at,overdue_days,overdue_seconds,deleted_on_time,deletion_method,policy_method,performed_by,status,simulation,verified
+DEL001,REC001,KHO-01,customer_ai_copy,2026-09-23T12:00:00,2026-12-22T12:00:00,2026-12-24T12:00:00,2,172800,False,SIMULATED_LIST_REMOVAL,Xóa logic; xóa vật lý trong 30 ngày,Simulated retention service,SIMULATED_DELETED,True,True
+DEL002,REC002,KHO-01,customer_ai_copy,2026-09-25T12:00:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Xóa logic; xóa vật lý trong 30 ngày,Simulated retention service,SIMULATED_DELETED,True,True
+DEL003,REC004,KHO-02,pseudonymized_data,2026-09-23T12:00:00,2026-12-22T12:00:00,2026-12-24T12:00:00,2,172800,False,SIMULATED_LIST_REMOVAL,Xóa vật lý và bảng khóa liên quan,Simulated retention service,SIMULATED_DELETED,True,True
+DEL004,REC005,KHO-02,pseudonymized_data,2026-09-25T12:00:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Xóa vật lý và bảng khóa liên quan,Simulated retention service,SIMULATED_DELETED,True,True
+DEL005,REC007,KHO-03,sandbox,2026-11-22T12:00:00,2026-12-22T12:00:00,2026-12-24T12:00:00,2,172800,False,SIMULATED_LIST_REMOVAL,Hủy môi trường hoặc xóa tập dữ liệu,Simulated retention service,SIMULATED_DELETED,True,True
+DEL006,REC008,KHO-03,sandbox,2026-11-24T12:00:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Hủy môi trường hoặc xóa tập dữ liệu,Simulated retention service,SIMULATED_DELETED,True,True
+DEL007,REC010,KHO-05,technical_log,2026-12-15T12:00:00,2026-12-22T12:00:00,2026-12-24T12:00:00,2,172800,False,SIMULATED_LIST_REMOVAL,Xóa tự động theo TTL,Simulated retention service,SIMULATED_DELETED,True,True
+DEL008,REC011,KHO-05,technical_log,2026-12-17T12:00:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Xóa tự động theo TTL,Simulated retention service,SIMULATED_DELETED,True,True
+DEL009,REC013,KHO-06,backup,2026-12-08T12:00:00,2026-12-22T12:00:00,2026-12-24T12:00:00,2,172800,False,SIMULATED_LIST_REMOVAL,Ghi đè theo chu kỳ; áp lại danh sách xóa khi khôi phục,Simulated retention service,SIMULATED_DELETED,True,True
+DEL010,REC014,KHO-06,backup,2026-12-10T12:00:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Ghi đè theo chu kỳ; áp lại danh sách xóa khi khôi phục,Simulated retention service,SIMULATED_DELETED,True,True
+DEL011,REC016,KHO-04,embedding,2026-11-14T12:00:00,2026-12-23T12:00:00,2026-12-24T12:00:00,1,86400,False,SIMULATED_LIST_REMOVAL,Xóa vector và cập nhật chỉ mục,Simulated retention service,SIMULATED_DELETED,True,True
+DEL012,REC017,KHO-04,embedding,2026-11-24T12:00:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Xóa vector và cập nhật chỉ mục,Simulated retention service,SIMULATED_DELETED,True,True
+DEL013,REC019,KHO-05,audit_log,2025-12-22T12:00:00,2026-12-22T12:00:00,2026-12-24T12:00:00,2,172800,False,SIMULATED_LIST_REMOVAL,Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt,Simulated retention service,SIMULATED_DELETED,True,True
+DEL014,REC020,KHO-05,audit_log,2025-12-24T12:00:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt,Simulated retention service,SIMULATED_DELETED,True,True
+DEL015,REC023,KHO-07,prompt,2026-12-24T11:58:00,2026-12-24T11:59:30,2026-12-24T12:00:00,0,30,False,SIMULATED_LIST_REMOVAL,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa,Simulated retention service,SIMULATED_DELETED,True,True
+DEL016,REC024,KHO-07,prompt,2026-12-24T11:59:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa,Simulated retention service,SIMULATED_DELETED,True,True
+DEL017,REC026,KHO-07,response,2026-12-24T11:58:00,2026-12-24T11:59:30,2026-12-24T12:00:00,0,30,False,SIMULATED_LIST_REMOVAL,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa,Simulated retention service,SIMULATED_DELETED,True,True
+DEL018,REC027,KHO-07,response,2026-12-24T11:59:00,2026-12-24T12:00:00,2026-12-24T12:00:00,0,0,True,SIMULATED_LIST_REMOVAL,Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa,Simulated retention service,SIMULATED_DELETED,True,True

@@ -1,52 +1,152 @@
 [
     {
         "record_id": "REC001",
-        "data_type": "prompt",
-        "created_at": "2026-10-01"
+        "data_type": "customer_ai_copy",
+        "created_at": "2026-09-23T12:00:00"
     },
     {
         "record_id": "REC002",
-        "data_type": "response",
-        "created_at": "2026-12-20"
+        "data_type": "customer_ai_copy",
+        "created_at": "2026-09-25T12:00:00"
     },
     {
         "record_id": "REC003",
-        "data_type": "log",
-        "created_at": "2026-08-01"
+        "data_type": "customer_ai_copy",
+        "created_at": "2026-09-26T12:00:00"
     },
     {
         "record_id": "REC004",
-        "data_type": "backup",
-        "created_at": "2026-12-01"
+        "data_type": "pseudonymized_data",
+        "created_at": "2026-09-23T12:00:00"
     },
     {
         "record_id": "REC005",
-        "data_type": "embedding",
-        "created_at": "2026-01-01"
+        "data_type": "pseudonymized_data",
+        "created_at": "2026-09-25T12:00:00"
     },
     {
         "record_id": "REC006",
-        "data_type": "sandbox",
-        "created_at": "2026-12-10"
+        "data_type": "pseudonymized_data",
+        "created_at": "2026-09-26T12:00:00"
     },
     {
         "record_id": "REC007",
-        "data_type": "customer_data",
-        "created_at": "2025-01-01"
+        "data_type": "sandbox",
+        "created_at": "2026-11-22T12:00:00"
     },
     {
         "record_id": "REC008",
-        "data_type": "training_data",
-        "created_at": "2026-06-27"
+        "data_type": "sandbox",
+        "created_at": "2026-11-24T12:00:00"
     },
     {
         "record_id": "REC009",
-        "data_type": "response",
-        "created_at": "2026-11-01"
+        "data_type": "sandbox",
+        "created_at": "2026-11-25T12:00:00"
     },
     {
         "record_id": "REC010",
+        "data_type": "technical_log",
+        "created_at": "2026-12-15T12:00:00"
+    },
+    {
+        "record_id": "REC011",
+        "data_type": "technical_log",
+        "created_at": "2026-12-17T12:00:00"
+    },
+    {
+        "record_id": "REC012",
+        "data_type": "technical_log",
+        "created_at": "2026-12-18T12:00:00"
+    },
+    {
+        "record_id": "REC013",
         "data_type": "backup",
-        "created_at": "2026-09-25"
+        "created_at": "2026-12-08T12:00:00"
+    },
+    {
+        "record_id": "REC014",
+        "data_type": "backup",
+        "created_at": "2026-12-10T12:00:00"
+    },
+    {
+        "record_id": "REC015",
+        "data_type": "backup",
+        "created_at": "2026-12-11T12:00:00"
+    },
+    {
+        "record_id": "REC016",
+        "data_type": "embedding",
+        "created_at": "2026-11-14T12:00:00",
+        "source_expiry_at": "2026-12-23T12:00:00"
+    },
+    {
+        "record_id": "REC017",
+        "data_type": "embedding",
+        "created_at": "2026-11-24T12:00:00",
+        "source_expiry_at": "2026-12-24T12:00:00"
+    },
+    {
+        "record_id": "REC018",
+        "data_type": "embedding",
+        "created_at": "2026-12-14T12:00:00",
+        "source_expiry_at": "2027-01-03T12:00:00"
+    },
+    {
+        "record_id": "REC019",
+        "data_type": "audit_log",
+        "created_at": "2025-12-22T12:00:00"
+    },
+    {
+        "record_id": "REC020",
+        "data_type": "audit_log",
+        "created_at": "2025-12-24T12:00:00"
+    },
+    {
+        "record_id": "REC021",
+        "data_type": "audit_log",
+        "created_at": "2025-12-25T12:00:00"
+    },
+    {
+        "record_id": "REC022",
+        "data_type": "audit_log",
+        "created_at": "2025-12-21T12:00:00",
+        "approved_investigation_hold": true
+    },
+    {
+        "record_id": "REC023",
+        "data_type": "prompt",
+        "created_at": "2026-12-24T11:58:00",
+        "response_completed_at": "2026-12-24T11:59:30"
+    },
+    {
+        "record_id": "REC024",
+        "data_type": "prompt",
+        "created_at": "2026-12-24T11:59:00",
+        "response_completed_at": "2026-12-24T12:00:00"
+    },
+    {
+        "record_id": "REC025",
+        "data_type": "prompt",
+        "created_at": "2026-12-24T11:59:50",
+        "response_completed_at": null
+    },
+    {
+        "record_id": "REC026",
+        "data_type": "response",
+        "created_at": "2026-12-24T11:58:00",
+        "response_completed_at": "2026-12-24T11:59:30"
+    },
+    {
+        "record_id": "REC027",
+        "data_type": "response",
+        "created_at": "2026-12-24T11:59:00",
+        "response_completed_at": "2026-12-24T12:00:00"
+    },
+    {
+        "record_id": "REC028",
+        "data_type": "response",
+        "created_at": "2026-12-24T11:59:50",
+        "response_completed_at": null
     }
 ]

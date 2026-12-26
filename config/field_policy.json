@@ -1,0 +1,14 @@
+{
+  "source": "MH-02 + TV2 mục 1 (F01–F12); cột thực tế lấy từ MH-01",
+  "allowed_columns": ["pseudo_id", "region_approx", "last_category", "order_cnt_90d", "campaign_tag", "feedback_clean"],
+  "forbidden_fields": {
+    "F07": ["full_name", "name", "ho_ten", "họ tên"],
+    "F08": ["phone", "phone_number", "sdt", "số điện thoại"],
+    "F09": ["email"],
+    "F10": ["payment_info", "payment_card", "card_number", "payment", "thông tin thanh toán"],
+    "F11": ["ip", "ip_address", "ip_detail"],
+    "F12": ["internal_notes", "raw_notes", "ghi chú nội bộ"]
+  },
+  "transformed_original_fields": ["customer_id", "purchase_history", "approx_location", "feedback_text", "campaign_label"],
+  "not_in_mh01": ["interaction_history (F05: lượt xem, giỏ hàng)"]
+}

@@ -1,0 +1,15 @@
+{
+    "basis": "MH-02/TV2 declared unnecessary groups F07-F12 vs MH-01 clean schema",
+    "row_count": 30,
+    "unnecessary_fields": 6,
+    "absent_fields": 6,
+    "data_minimization_rate": 100.0,
+    "column_allowlist_match": true,
+    "raw_transformed_fields_present": [],
+    "valid_unique_pseudo_ids": true,
+    "regex_flagged_rows": 0,
+    "not_in_mh01": [
+        "interaction_history (F05: lượt xem, giỏ hàng)"
+    ],
+    "limitation": "Only checks the delivered clean sample and declared source schema; raw source is not provided. Does not establish actual ETL or full privacy compliance."
+}

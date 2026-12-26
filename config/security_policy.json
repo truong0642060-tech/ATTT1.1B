@@ -1,12 +1,15 @@
 {
-    "retention_days": {
-        "customer_data": 365,
-        "training_data": 180,
-        "prompt": 30,
-        "response": 30,
-        "log": 90,
-        "embedding": 180,
-        "backup": 90,
-        "sandbox": 7
-    }
+  "source": "CaseStudy_1_1B_TV2.docx, mục 3 và 3.1",
+  "scope": "Mô phỏng TTL T1; KHO-01 chỉ bản sao phục vụ AI, không xóa hồ sơ nghiệp vụ",
+  "policies": {
+    "customer_ai_copy": {"store": "KHO-01", "days": 90, "method": "Xóa logic; xóa vật lý trong 30 ngày"},
+    "pseudonymized_data": {"store": "KHO-02", "days": 90, "method": "Xóa vật lý và bảng khóa liên quan"},
+    "sandbox": {"store": "KHO-03", "days": 30, "method": "Hủy môi trường hoặc xóa tập dữ liệu"},
+    "embedding": {"store": "KHO-04", "days": 90, "source_limited": true, "method": "Xóa vector và cập nhật chỉ mục"},
+    "technical_log": {"store": "KHO-05", "days": 7, "method": "Xóa tự động theo TTL"},
+    "audit_log": {"store": "KHO-05", "months": 12, "method": "Xóa theo lịch; loại trừ hồ sơ giữ theo phê duyệt"},
+    "backup": {"store": "KHO-06", "days": 14, "method": "Ghi đè theo chu kỳ; áp lại danh sách xóa khi khôi phục"},
+    "prompt": {"store": "KHO-07", "event": "response_completed_at", "method": "Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa"},
+    "response": {"store": "KHO-07", "event": "response_completed_at", "method": "Xóa bộ nhớ tạm ngay sau phản hồi; không ghi đĩa"}
+  }
 }

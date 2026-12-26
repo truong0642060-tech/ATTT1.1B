@@ -1,0 +1,7 @@
+﻿field_id,forbidden_field,present_in_mh01,removed_from_ai_schema
+F07,full_name,False,True
+F08,phone,False,True
+F09,email,False,True
+F10,payment_info,False,True
+F11,ip,False,True
+F12,internal_notes,False,True

@@ -1,12 +1,16 @@
 {
-    "check_date": "2026-12-24",
+    "check_date": "2026-12-24T12:00:00",
+    "time_zone": "ICT (UTC+7)",
     "simulation": true,
-    "total_records": 10,
-    "due_records": 8,
-    "deleted_records": 8,
-    "remaining_records": 2,
-    "on_time_deletion_rate": 25.0,
-    "overdue_before": 6,
+    "total_records": 28,
+    "due_records": 18,
+    "deleted_records": 18,
+    "remaining_records": 10,
+    "investigation_hold_count": 1,
+    "on_time_deletion_rate": 50.0,
+    "overdue_before": 9,
     "overdue_after": 0,
-    "deletion_verification_rate": 100.0
+    "deletion_verification_rate": 100.0,
+    "stores_with_deletion_evidence": 7,
+    "note": "T1 simulation only. No real DB, physical deletion, key/vector destruction, backup restoration or vendor certification."
 }

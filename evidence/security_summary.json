@@ -1,25 +1,52 @@
 {
     "MH05": {
-        "total_tests": 15,
-        "passed_tests": 15,
+        "simulation": true,
+        "total_tests": 30,
+        "passed_tests": 30,
         "failed_tests": 0,
-        "actual_sensitive": 11,
-        "detected_sensitive": 11,
-        "false_positives": 0,
+        "actual_sensitive_cases": 22,
+        "blocked_sensitive_cases": 22,
+        "false_positive_cases": 0,
+        "expected_sensitive_items": 25,
+        "correctly_detected_items": 25,
+        "missed_items": 0,
+        "false_positive_items": 0,
         "detection_rate": 100.0,
-        "leakage_count": 0
+        "case_detection_rate": 100.0,
+        "leakage_count": 0,
+        "sanitization_failures": 0,
+        "note": "Leakage count is missed cases permitted by the simulated gate, not observed external disclosure."
     },
     "MH06": {
-        "check_date": "2026-12-24",
+        "check_date": "2026-12-24T12:00:00",
+        "time_zone": "ICT (UTC+7)",
         "simulation": true,
-        "total_records": 10,
-        "due_records": 8,
-        "deleted_records": 8,
-        "remaining_records": 2,
-        "on_time_deletion_rate": 25.0,
-        "overdue_before": 6,
+        "total_records": 28,
+        "due_records": 18,
+        "deleted_records": 18,
+        "remaining_records": 10,
+        "investigation_hold_count": 1,
+        "on_time_deletion_rate": 50.0,
+        "overdue_before": 9,
         "overdue_after": 0,
-        "deletion_verification_rate": 100.0
+        "deletion_verification_rate": 100.0,
+        "stores_with_deletion_evidence": 7,
+        "note": "T1 simulation only. No real DB, physical deletion, key/vector destruction, backup restoration or vendor certification."
     },
-    "data_minimization_rate": null
+    "data_minimization_rate": 100.0,
+    "minimization_details": {
+        "basis": "MH-02/TV2 declared unnecessary groups F07-F12 vs MH-01 clean schema",
+        "row_count": 30,
+        "unnecessary_fields": 6,
+        "absent_fields": 6,
+        "data_minimization_rate": 100.0,
+        "column_allowlist_match": true,
+        "raw_transformed_fields_present": [],
+        "valid_unique_pseudo_ids": true,
+        "regex_flagged_rows": 0,
+        "not_in_mh01": [
+            "interaction_history (F05: lượt xem, giỏ hàng)"
+        ],
+        "limitation": "Only checks the delivered clean sample and declared source schema; raw source is not provided. Does not establish actual ETL or full privacy compliance."
+    }
 }
